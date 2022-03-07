@@ -8,7 +8,7 @@ A website where users can post music-related discussions, comment on discussions
 
 List of features needed for the minimum viable product, MVP
 
-# Database Schema
+# [Database Schema](https://github.com/tristanhuckabee-work/Medium-GP-Clone/wiki/Database-Schema)
 
 PostgreSQL schema of database
 
