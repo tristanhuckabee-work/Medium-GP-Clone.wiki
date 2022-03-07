@@ -17,7 +17,7 @@ A website where users can post music-related discussions, comment on discussions
 * Record authors can delete their records
 * Anyone can view records
 * Guest users cannot create records
-- Prompts log-in or sign-up model
+  - Prompts log-in or sign-up model
 
 ## Comments
 * Logged in Users can post Comments on Records
@@ -38,8 +38,8 @@ A website where users can post music-related discussions, comment on discussions
 
 ## Feeds
 * Generated on-load from followed accounts and recommended records
-- Recommended records are sorted by applause
-- Followed account records are sorted by creation date
+  - Recommended records are sorted by applause
+  - Followed account records are sorted by creation date
 * Anyone can view the feed
 * The feed is updated after the user follows a user
 
