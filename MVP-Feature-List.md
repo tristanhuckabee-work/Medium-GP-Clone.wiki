@@ -11,17 +11,20 @@ A website where users can post music-related discussions, comment on discussions
 
 # Hosting on Heroku
 
-# Stories
+# Stories(Records)
 * Guest users can view stories, but can not interact
 * Logged in Users can view and bookmark stories
 
-# Comments/Stories comments
+# Comments/Stories(Records) comments
+* Logged in Users can post Comments & Stories(Records) 
 
-# Likes 
+# Likes (applauds)
 * Logged in Users can like a post
 * Logged out Users can't like a post
 
 # Follows & Feeds
+* Logged in Users can follow other accounts
+* Guest Users cannot follow other accounts
 
 # Bonus features
 * Topics/Categories
