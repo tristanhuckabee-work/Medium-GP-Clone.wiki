@@ -8,3 +8,16 @@ A website where users can post music-related discussions, comment on discussions
 * Users can't use certain features without logging in
 * Logged in users are directed to their profile page
 * Logged out users are directed to a page
+
+# Hosting on Heroku
+
+# Stories
+
+# Comments/Stories comments
+
+# Likes 
+
+# Follows & Feeds
+
+# Bonus features
+* Topics/Categories
