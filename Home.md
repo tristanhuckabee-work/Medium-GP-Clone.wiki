@@ -17,7 +17,7 @@ PostgreSQL schema of database
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 Link to our api documentation
 
-# Frontend Routes
+# [Frontend Routes](https://github.com/tristanhuckabee-work/Medium-GP-Clone/wiki/Frontend-Routes)
 
 Routes that return an HTML page that the user can interact with
 
