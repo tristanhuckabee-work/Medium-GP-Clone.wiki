@@ -4,7 +4,7 @@ This example will be based off of [medium](https://medium.com)
 
 A website where users can post music-related discussions, comment on discussions, follow and like specific feeds and users.
 
-# Feature List
+# [Feature List](https://github.com/tristanhuckabee-work/Medium-GP-Clone/wiki/MVP-Feature-List#mvp-feature-list)
 
 List of features needed for the minimum viable product, MVP
 
