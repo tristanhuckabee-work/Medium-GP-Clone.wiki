@@ -2,30 +2,47 @@
 
 A website where users can post music-related discussions, comment on discussions, follow and like specific feeds and users.
 
-# New account creation, log in, log out, and guest/demo login
+## New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in
 * Logged in users are directed to their profile page
 * Logged out users are directed to a page
 
-# Hosting on Heroku
+## Hosting on Heroku
 
-# Stories(Records)
-* Guest users can view stories, but can not interact
-* Logged in Users can view and bookmark stories
+## Records
+* Logged in Users can create records
+* Record authors can edit their records
+* Record authors can delete their records
+* Anyone can view records
+* Guest users cannot create records
+- Prompts log-in or sign-up model
 
-# Comments/Stories(Records) comments
-* Logged in Users can post Comments & Stories(Records) 
+## Comments
+* Logged in Users can post Comments on Records
+* Comment authors can edit their comment
+* Comment authors can delete their comment
+* Anyone can view comments
 
-# Likes (applauds)
-* Logged in Users can like a post
-* Logged out Users can't like a post
+## Applause
+* Logged in Users can applaud a record/comment
+* Logged in users can un-applaud a record/comment
+* Anyone can see the applause
 
-# Follows & Feeds
-* Logged in Users can follow other accounts
+## Follows
+* Logged in Users can follow other users
+* Followers can unfollow other users
+* Anyone can view a user's follow list
 * Guest Users cannot follow other accounts
 
-# Bonus features
-* Topics/Categories
-* Bookmarks
+## Feeds
+* Generated on-load from followed accounts and recommended records
+- Recommended records are sorted by applause
+- Followed account records are sorted by creation date
+* Anyone can view the feed
+* The feed is updated after the user follows a user
+
+## Bonus features
+### Topics
+### Albums
