@@ -1,4 +1,4 @@
-Welcome to the Medium-GP-Clone wiki!
+# Welcome to the Medium-GP-Clone wiki!
 
 This example will be based off of [medium](https://medium.com)
 
