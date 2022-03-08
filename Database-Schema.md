@@ -31,3 +31,12 @@
 | recordId    | int       | not null     |
 | createdAt   | timestamp | not null     |
 | updatedAt   | timestamp | not null     |
+
+### `Applaud`
+| column name | data type | details      |
+|-------------|-----------|--------------|
+| id          | int       | pk, not null |
+| userId      | int       | not null     |
+| recordId    | int       | not null     |
+| createdAt   | timestamp | not null     |
+| updatedAt   | timestamp | not null     |
