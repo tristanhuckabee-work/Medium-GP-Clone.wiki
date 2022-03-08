@@ -21,3 +21,13 @@
 | userId      | int          | not null     |
 | createdAt   | timestamp    | not null     |
 | updatedAt   | timestamp    | not null     |
+
+### `Comment`
+| column name | data type | details      |
+|-------------|-----------|--------------|
+| id          | int       | pk, not null |
+| description | text      | not null     |
+| userId      | int       | not null     |
+| recordId    | int       | not null     |
+| createdAt   | timestamp | not null     |
+| updatedAt   | timestamp | not null     |
