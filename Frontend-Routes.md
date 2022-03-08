@@ -1,14 +1,14 @@
 # User-facing routes
-##\/login
+## \/login
 
-##\/sign-up
+## \/sign-up
 
-##\/
+## \/
 
-##\/Bookmarks
+## \/Bookmarks
 
-##\/Record/:id
+## \/Record/:id
 
-##\/Write
+## \/Write
 
-##\/User/:id
+## \/User/:id
