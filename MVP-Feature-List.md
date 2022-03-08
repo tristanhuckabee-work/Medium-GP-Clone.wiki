@@ -33,13 +33,10 @@ A website where users can post music-related discussions, comment on discussions
 ## Follows
 * Logged in Users can follow other users
 * Followers can unfollow other users
-* Anyone can view a user's follow list
-* Guest Users cannot follow other accounts
+* Anyone can view a user's following and followers lists
 
 ## Feeds
-* Generated on-load from followed accounts and recommended records
-  - Recommended records are sorted by applause
-  - Followed account records are sorted by creation date
+* Generated on-load from recommended records
 * Anyone can view the feed
 * The feed is updated after the user follows a user
 
