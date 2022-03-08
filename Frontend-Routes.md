@@ -12,3 +12,5 @@
 ## /Write
 
 ## /User/:id
+
+# /tag/:id
