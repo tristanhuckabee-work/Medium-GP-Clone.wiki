@@ -1,7 +1,7 @@
 # User-facing routes
-## `/login`
+## `/Login`
 
-## `/sign-up`
+## `/Sign-Up`
 
 ## `/`
 
@@ -13,4 +13,4 @@
 
 ## `/User/:id`
 
-## `/tag/:id`
+## `/Tag/:id`
