@@ -21,7 +21,7 @@
 | userId      | int          | not null     |
 | createdAt   | timestamp    | not null     |
 | updatedAt   | timestamp    | not null     |
-
+* `Record.userId references User.id`
 ### `Comment`
 | column name | data type | details      |
 |-------------|-----------|--------------|
@@ -31,7 +31,8 @@
 | recordId    | int       | not null     |
 | createdAt   | timestamp | not null     |
 | updatedAt   | timestamp | not null     |
-
+* `Comment.userId reference user.id`
+* `Comment.recordId reference Record.id`
 ### `Applaud`
 | column name | data type | details      |
 |-------------|-----------|--------------|
@@ -40,3 +41,15 @@
 | recordId    | int       | not null     |
 | createdAt   | timestamp | not null     |
 | updatedAt   | timestamp | not null     |
+* `Applaud.userId reference User.id`
+* `Applaud.recordId reference Record.id`
+### `Follow`
+| column name | data type | details      |
+|-------------|-----------|--------------|
+| id          | int       | pk, not null |
+| userId      | int       | not null     |
+| followerId  | int       | not null     |
+| createdAt   | timestamp | not null     |
+| updatedAt   | timestamp | not null     |
+* `Follow.userId reference User.id`
+* `Follow.followerId reference User.id`
