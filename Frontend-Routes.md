@@ -1,16 +1,16 @@
 # User-facing routes
-## `/Login`
+## `/login`
 
-## `/Sign-Up`
+## `/sign-Up`
 
 ## `/`
 
-## `/Bookmarks`
+## `/bookmarks`
 
-## `/Record/:id`
+## `/record/:id`
 
-## `/Write`
+## `/create-record`
 
-## `/User/:id`
+## `/user/:id`
 
-## `/Tag/:id`
+## `/tag/:id`
