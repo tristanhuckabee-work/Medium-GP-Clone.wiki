@@ -21,5 +21,8 @@ Link to our api documentation
 
 Routes that return an HTML page that the user can interact with
 
+# [User Stories]()
+
+The expected experience of a User of Vinyl
 
 
