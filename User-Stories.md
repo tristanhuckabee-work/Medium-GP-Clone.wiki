@@ -64,7 +64,12 @@
 
 # Follows
 **As a signed in user, I want to follow a user to keep my eyes on them.**
-- 
+- A button is present on a user's profile page. (Not the current user's).
+- Once Clicked, the user will be added to the current user's follows and the current user will be added to the followed user's followers.
+
+**As a signed in user, I want to unfollow a user to stop following them.**
+- A button is present on a user's profile page. (Not the current user's).
+- Once Clicked, the user will be removed from the current user's follows and the current user will be removed from the followed user's followers.
 
 # Comments
 **As a signed in user, I want to create a comment on a Record to discuss the Record.**
