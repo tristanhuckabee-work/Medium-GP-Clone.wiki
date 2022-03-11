@@ -19,18 +19,20 @@
 - Should redirect the user to the Feed if successful.
 
 # Records
-## As a user, 
-###
-- 
+## As a user, I want to create a Record to share my opinions with other users and receive clout.
+### Acceptance Criteria
+- On the Navigation Bar, a create record button is always present.
+- Once clicked, should redirect the user to `/records/new`.
+- A form for creating a new Record should appear, with optional media.
 ## As a signed in user, 
-###
+### Acceptance Criteria
 - 
 ## As a not signed in user, 
-###
+### Acceptance Criteria
 - 
 ## As a Record's author,  
-###
+### Acceptance Criteria
 - 
 ## As a Record's author, 
-###
+### Acceptance Criteria
 - 
