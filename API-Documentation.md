@@ -20,5 +20,5 @@ Logged in user can applaud and unapplaud a record with visible confirmation with
 
 Logged in users can follow and unfollow other users with visible confirmation without causing a refresh/redirect.
 
--`POST '/users/:id/follows'`
--`DELETE '/users/:id/follows'`
+- `POST '/users/:id/follows'`
+- `DELETE '/users/:id/follows'`
