@@ -69,7 +69,7 @@
 - On click, should remove an applause from the Record.
 
 # Follows
-## As a signed in user, I want to follow a user to see it on my feed.
+## As a signed in user, I want to follow a user to keep my eyes on them.
 ### Acceptance Criteria
 - 
 
