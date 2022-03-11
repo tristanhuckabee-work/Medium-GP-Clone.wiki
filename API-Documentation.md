@@ -1,10 +1,6 @@
 # API-Routes
 Vinyl uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
-## Sign-in
-
-## Sign-up
-
 ## Comments
 
 **Logged in user can post a comment, edit a comment, and delete a comment on a record with visible confirmation without causing a refresh/redirect**.
