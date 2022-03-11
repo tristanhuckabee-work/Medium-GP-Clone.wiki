@@ -1,10 +1,10 @@
 # Sign In / Sign Up / Demo Sign In
-## As a new User, I will view splash page to sign up.
+```## As a new User, I will view splash page to sign up.
 ### Acceptance Criteria
 - A sign up button is present on the splash page.
 - A modal should appear with a form to sign up.
 - Should redirect the user to the Feed if successful.
-- Missing / incorrect information should notify me of errors in my input.
+- Missing / incorrect information should notify me of errors in my input.```
 
 ## As a returning User, I will view splash page to sign in.
 ### Acceptance Criteria
