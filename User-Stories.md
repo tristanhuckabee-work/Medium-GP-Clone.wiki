@@ -87,7 +87,11 @@
 ### Acceptance Criteria
 - On each of the user's comments, there is a button to edit the comment.
 - Once clicked, a form appears to edit the comment.
-- Once submitted, the updated comment should remain
-## 
+- Once submitted, the updated comment should remain at its previous position in the comments.
+## As a Comment's Author, I want to delete my comment to remove my comment.
 ### Acceptance Criteria
-- 
+- On each of the user's comments, there is a button to delete the comment.
+- Once clicked, a confirmation drop-down appears.
+- A button to confirm appears.
+- A button to cancel appears.
+- Upon confirmation, the comment is removed from comments.
