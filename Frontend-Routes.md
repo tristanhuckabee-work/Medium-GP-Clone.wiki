@@ -1,9 +1,9 @@
 # User-facing routes
 ## `/`
 As a logged out user, you should see the top 6 trending Records Titles on Vinyl, NAV bar with Sign in/up buttons & demo Sign in button, splash screen with styling.
-* Sign in button onclick brings up model
+* Sign in button onclick brings up modal
   * `POST '/'`
-* Sign up button onclick brings up model
+* Sign up button onclick brings up modal
   * `POST '/'`
 * Demo Sign in button `GET '/records'`
 * Record Titles can be clicked on `GET '/records/:id'`
