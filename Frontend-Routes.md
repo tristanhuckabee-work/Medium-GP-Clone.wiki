@@ -26,7 +26,7 @@ Brings up specific Records page
 Brings up a form for a new Record by the logged in user.
 * `GET '/records/new'`
 * `POST '/records/new'`
-## `/user/:id`
+## `/users/:id`
 Brings up the logged in user's profile page, shows a list of user's records, name, and picture if applicable.
 * `GET '/users/id'`
 
