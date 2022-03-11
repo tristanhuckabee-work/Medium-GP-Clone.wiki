@@ -20,12 +20,16 @@ NAV bar on side, shows: feed, (bonus)albums, create record, user profile.
 * User Profile button `GET '/users/:id'`
 
 ## `/records/:id`
-Brings up specific Records page: 
-
+Brings up specific Records page
+* `GET '/records/:id'`
 ## `/records/new`
-
+Brings up a form for a new Record by the logged in user.
+* `GET '/records/new'`
+* `POST '/records/new'`
 ## `/user/:id`
+Brings up the logged in user's profile page, shows a list of user's records, name, and picture if applicable.
+* `GET '/users/id'`
 
+## BONUS
 ## `/topics/:id`
-
 ## `/albums`
