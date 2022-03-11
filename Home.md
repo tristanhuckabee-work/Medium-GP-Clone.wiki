@@ -12,7 +12,7 @@ List of features needed for the minimum viable product, MVP
 
 PostgreSQL schema of database
 
-# API documentation
+# [API documentation](https://github.com/tristanhuckabee-work/Medium-GP-Clone/wiki/API-Documentation)
 
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 Link to our api documentation
