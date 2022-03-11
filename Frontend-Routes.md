@@ -10,14 +10,14 @@ As a logged out user, you should see the top 6 trending Records Titles on Vinyl,
   * non logged in users will have an option to sign up/in on the Record
 
 ## `/records`
-only can be accessed once logged in
+- Can only be accessed once logged in
 Shows Records with title, author, first 150 characters of Record body & image if provided. "Albums" button always appears, edit & delete button only if user is author of Record. (bonus: shows associated topic).
 NAV bar on side, shows: feed, (bonus)albums, create record, user profile.
 * Record clicked on `GET '/records/:id'`
 * Feed button `GET '/records'`
 * (Bonus)Albums `GET '/users/:id/albums'`
-* Create Record button `GET '/records/new'`
-* User Profile button `GET '/users/:id'`
+* Create Record Button
+* User Profile Button
 
 ## `/records/:id`
 Brings up specific Records page
