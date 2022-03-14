@@ -15,7 +15,6 @@ Shows Records with title, author, first 150 characters of Record body & image if
 NAV bar on side, shows: feed, (bonus)albums, create record, user profile.
 * Record clicked on `GET '/records/:id'`
 * Feed button `GET '/records'`
-* Update button `PUT '/records/:id/edit'`
 * (Bonus)Albums `GET '/users/:id/albums'`
 * Create Record Button
 * User Profile Button
@@ -23,6 +22,8 @@ NAV bar on side, shows: feed, (bonus)albums, create record, user profile.
 ## `/records/:id`
 Brings up specific Records page
 * `GET '/records/:id'`
+* Update button `GET'/records/:id/edit'`
+* Delete button `DELETE '/records/:id'`
 ## `/records/new`
 Brings up a form for a new Record by the logged in user.
 * `GET '/records/new'`
