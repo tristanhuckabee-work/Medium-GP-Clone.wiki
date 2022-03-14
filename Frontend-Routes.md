@@ -21,7 +21,6 @@ NAV bar on side, shows: feed, (bonus)albums, create record, user profile.
 
 ## `/records/:id`
 Brings up specific Records page
-* `GET '/records/:id'`
 * Update button `GET'/records/:id/edit'`
 * Delete button `DELETE '/records/:id'`
 ## `/records/new`
