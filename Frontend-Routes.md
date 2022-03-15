@@ -4,7 +4,7 @@ As a logged out user, you should see the top 6 trending Records Titles on Vinyl,
 * Sign in button onclick brings up modal
   * `POST '/'`
 * Sign up button onclick brings up modal
-  * `POST '/'`
+  * `POST '/sign-up'`
 * Demo Sign in button `GET '/records'`
 * Record Titles can be clicked on `GET '/records/:id'`
   * non logged in users will have an option to sign up/in on the Record
