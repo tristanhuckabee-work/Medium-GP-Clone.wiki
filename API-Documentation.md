@@ -3,10 +3,9 @@ Vinyl uses the following API routes to dynamically update the page to create a s
 
 ## Comments
 
-Logged in user can post a comment, edit a comment, and delete a comment on a record with visible confirmation without causing a refresh/redirect.
+Logged in user can post a comment and delete a comment on a record with visible confirmation without causing a refresh/redirect.
 
 - `POST '/records/:id/comments/:commentsId'`
-- `PUT '/records/:id/comments/:commentsId'`
 - `DELETE '/records/:id/comments/:commentsId'`
 
 ## Applauds
