@@ -14,7 +14,7 @@ A website where users can post music-related discussions, comment on discussions
 ## Records
 * Logged in Users can create records
 * Record authors can delete their records
-* Anyone can view records
+* Guest and Logged in Users can view records
 * Guest users cannot create records
   - Prompts log-in or sign-up model
 
