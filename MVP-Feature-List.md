@@ -35,9 +35,9 @@ A website where users can post music-related discussions, comment on discussions
 * Anyone can view a user's following and followers lists
 
 ## Feeds
-* Generated on-load from recommended records
-* Anyone can view the feed
-* The feed is updated after the user follows a user
+* Generated on-load from records
+* Logged in & Demo users can view the Feed
+* The feed is updated after the user creates a Record
 
 ## Bonus features
 ### Topics
